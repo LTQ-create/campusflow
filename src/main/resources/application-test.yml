@@ -1,0 +1,5 @@
+campusflow:
+  cache:
+    warmup-on-startup: false
+  stream:
+    enabled: false
